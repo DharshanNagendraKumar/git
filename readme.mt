@@ -1,0 +1,3 @@
+Chennai is bracing for a period of intense rainfall and potential disruption as a fresh weather system building near Sri Lanka is forecast to intensify into a cyclonic storm. 
+    The Indian Meteorological Department (IMD) is monitoring the low-pressure area over the Comorin region and the southwest Bay of Bengal, 
+    which is expected to develop into a depression and could become Cyclone Senyar by Wednesday.
